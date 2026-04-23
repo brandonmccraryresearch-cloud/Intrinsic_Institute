@@ -19,7 +19,7 @@ sympy>=1.12
 pyyaml>=6.0
 
 # Testing (optional, for health checks)
-httpx>=0.25.0
+httpx>=0.28.1
 
 # Note: Excluded from Cloud Run deployment:
 # - celery, redis (not needed for stateless Cloud Run)
