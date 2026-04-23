@@ -8,7 +8,7 @@ uvicorn[standard]>=0.24.0
 pydantic>=2.5.0
 
 # CORS and request handling
-python-multipart>=0.0.6
+python-multipart>=0.0.26
 
 # Scientific computing (IRH core modules)
 numpy>=1.24.0
