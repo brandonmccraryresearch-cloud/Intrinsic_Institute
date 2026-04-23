@@ -3,7 +3,7 @@
 # THEORETICAL FOUNDATION: IRH v21.1 Manuscript
 
 # Core API framework
-fastapi>=0.104.0
+fastapi>=0.136.0
 uvicorn[standard]>=0.24.0
 pydantic>=2.5.0
 
